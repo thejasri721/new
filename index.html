@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Google-style + Formspree</title>
+  <style>
+    /* Minimal Google-like centering style */
+    html,body {
+      height:100%;
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color:#222;
+    }
+    .wrap {
+      height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+    }
+    .logo {
+      font-size:64px;
+      font-weight:700;
+      letter-spacing:2px;
+      margin-bottom:24px;
+      color:#4285F4; /* playful single color */
+    }
+    form {
+      width:100%;
+      max-width:560px;
+      display:flex;
+      gap:8px;
+      align-items:center;
+    }
+    input[type="search"] {
+      flex:1;
+      height:44px;
+      padding:0 14px;
+      font-size:18px;
+      border:1px solid #dfe1e5;
+      border-radius:24px;
+      outline:none;
+    }
+    button {
+      height:44px;
+      padding:0 16px;
+      border-radius:24px;
+      border:none;
+      background:#1a73e8;
+      color:white;
+      font-weight:600;
+      cursor:pointer;
+    }
+    .muted { margin-top:14px; color:#6a6a6a; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <!-- Replace with an image logo if you want -->
+    <div class="logo">MySearch</div>
+
+    <!-- FORMspree form: replace YOUR_FORM_ID with the ID from Formspree dashboard -->
+    <form action=https://formspree.io/f/xjkeddvl method="POST">
+      <!-- Give input a name so Formspree receives it -->
+      <input name="query" type="search" placeholder="Search (demo) — submissions go to Formspree" aria-label="Search" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="muted">
+      This is a static demo page — submissions are handled by Formspree.
+    </div>
+  </div>
+</body>
+</html>
